@@ -1,0 +1,10 @@
+{
+  "schema": "idea-baby-receipt-anchor/v1",
+  "day": "2026-12-17",
+  "rootHash": "db2e8543351e44e27abcec6fa9de17c426e4920b3a482b3d3ad57e3eb341f3de",
+  "prevRootHash": "5f6ff05faf1a1fac4f6db0eb7f7322ea7b00d71175ae790da2da80e7ebd8e818",
+  "ideaCount": 0,
+  "anchoredAt": "2026-12-18T01:01:57.052Z",
+  "leavesUrl": "https://api.myapp.com/api/receipts/anchors/2026-12-17/leaves",
+  "publicKeysUrl": "https://api.myapp.com/api/receipts/keys"
+}
